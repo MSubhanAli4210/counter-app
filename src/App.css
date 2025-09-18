@@ -78,8 +78,16 @@
   font-size: 20px;
 }
 
-.buttons :hover{
-  background-color: rgb(204, 32, 32);
+.button2:hover{
+  background: rgb(204, 32, 32);
+}
+
+.button1:hover{
+  background: green;
+}
+
+.button3:hover{
+  background: yellow;
 }
 
 .button1{
